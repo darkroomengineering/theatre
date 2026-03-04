@@ -37,7 +37,7 @@
     "@types/jest": "^26.0.23",
     "@typescript-eslint/eslint-plugin": "^6.16.0",
     "@typescript-eslint/parser": "^6.16.0",
-    "esbuild": "^0.18.18",
+    "esbuild": "^0.25.0",
     "eslint": "^8.56.0",
     "eslint-plugin-import": "2.29.1",
     "eslint-plugin-jsx-a11y": "^6.7.1",

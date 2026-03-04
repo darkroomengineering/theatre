@@ -58,7 +58,7 @@
     "@types/react-dom": "^18.2.7",
     "@types/styled-components": "^5.1.26",
     "@types/three": "0.155.0",
-    "esbuild": "^0.18.17",
+    "esbuild": "^0.25.0",
     "lodash-es": "^4.17.21",
     "npm-run-all": "^4.1.5",
     "polished": "^4.1.3",
